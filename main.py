@@ -10,12 +10,12 @@ class TodoApp:
         self.root.title("To-Do Manager")
         self.root.geometry("600x800")
         self.root.config(bg="pink")
-
+        
         self._build_title()
         self._build_input()
         self._build_list()
         self._build_buttons()
-
+        
     # Ui
     def _build_title(self) -> None:
         tk.Label(
